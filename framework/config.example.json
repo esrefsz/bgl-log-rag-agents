@@ -1,0 +1,129 @@
+{
+  "_comment": "Paths are relative to this file. API key is read from the env var named in api.api_key_env.",
+  "system": {
+    "system_name": "the IBM Blue Gene/L supercomputer (RAS event log)",
+    "system_description": "Records come from compute-node kernels, I/O-node daemons (ciod), link cards and the control system (MMCS, BGLMASTER, MONITOR).",
+    "interval_guidance": "- For this system a fault interval contains ONLY records whose own message matches the fault's log signature. Diagnostic/context records around a fault (register or address dumps, floating-point status lines, 'rts internal error', machine state) are NOT part of the interval and are not faults themselves."
+  },
+  "data": {
+    "segments_dir": "../data/bgl_test_v1",
+    "segments": "all"
+  },
+  "kb": {
+    "dir": "../bgl/kb",
+    "max_chunk": 2500
+  },
+  "embedding": {
+    "provider": "openai_compat",
+    "base_url": "https://YOUR-SERVER/v1",
+    "api_key_env": "LLM_API_KEY",
+    "model": "Qwen3-Embedding-8B"
+  },
+  "api": {
+    "provider": "openai_compat",
+    "base_url": "https://YOUR-SERVER/v1",
+    "api_key_env": "LLM_API_KEY",
+    "verify_ssl": true,
+    "timeout": 300,
+    "max_tokens": 4000,
+    "max_timeout_retry": 2,
+    "retry_delay": 2,
+    "max_retry_delay": 60,
+    "extra_body": {}
+  },
+  "models": [
+    "DeepSeek-V4.1-Flash-1017",
+    "Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+    "openai/gpt-oss-120b"
+  ],
+  "param_sets": [
+    {
+      "name": "b150_w50_s25",
+      "block_size": 150,
+      "window_size": 50,
+      "stride": 25,
+      "boundary_overlap": 10
+    }
+  ],
+  "window": {
+    "block_size": 150,
+    "window_size": 50,
+    "stride": 25,
+    "boundary_overlap": 10
+  },
+  "agents": {
+    "temperature": 0.2,
+    "single_agent": false
+  },
+  "orchestrator": {
+    "enabled": true,
+    "tools": [
+      "retrieve_boundary_logs",
+      "search_target_doc"
+    ],
+    "max_tool_calls": 6,
+    "max_logs_per_call": 60,
+    "temperature": 0.1,
+    "fallback_on_silent_normal": true
+  },
+  "rag": {
+    "mode": "topk",
+    "k": 8,
+    "only_faults": false,
+    "query_max_chars": 4000
+  },
+  "repeats": 3,
+  "concurrency": 8,
+  "output_dir": "../runs",
+  "variants": [
+    {
+      "name": "full"
+    },
+    {
+      "name": "rag_all",
+      "rag": {
+        "mode": "all"
+      }
+    },
+    {
+      "name": "no_rag",
+      "rag": {
+        "mode": "none"
+      }
+    },
+    {
+      "name": "single_agent",
+      "agents": {
+        "single_agent": true
+      }
+    },
+    {
+      "name": "no_orchestrator",
+      "orchestrator": {
+        "enabled": false
+      }
+    },
+    {
+      "name": "orch_no_tools",
+      "orchestrator": {
+        "tools": []
+      }
+    },
+    {
+      "name": "orch_only_logs",
+      "orchestrator": {
+        "tools": [
+          "retrieve_boundary_logs"
+        ]
+      }
+    },
+    {
+      "name": "orch_only_doc",
+      "orchestrator": {
+        "tools": [
+          "search_target_doc"
+        ]
+      }
+    }
+  ]
+}

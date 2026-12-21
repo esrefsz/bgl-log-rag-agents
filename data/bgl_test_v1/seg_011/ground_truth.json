@@ -1,0 +1,51 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     693,
+     694
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 4,
+    "category": "KERNMNTF",
+    "interval": [
+     699,
+     706
+    ],
+    "n_alert": 8
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     790,
+     1505
+    ],
+    "n_alert": 712
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     869,
+     869
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 40,
+    "category": "KERNTLBE",
+    "interval": [
+     1559,
+     1559
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

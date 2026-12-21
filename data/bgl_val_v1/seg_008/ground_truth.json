@@ -1,0 +1,33 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     601,
+     603
+    ],
+    "n_alert": 3
+   },
+   {
+    "fault_id": 5,
+    "category": "KERNTERM",
+    "interval": [
+     688,
+     1711
+    ],
+    "n_alert": 1024
+   },
+   {
+    "fault_id": 6,
+    "category": "KERNREC",
+    "interval": [
+     1712,
+     2000
+    ],
+    "n_alert": 289
+   }
+  ]
+ }
+}

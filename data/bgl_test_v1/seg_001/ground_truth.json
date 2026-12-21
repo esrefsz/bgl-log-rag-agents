@@ -1,0 +1,24 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 25,
+    "category": "KERNPAN",
+    "interval": [
+     105,
+     105
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1773,
+     1773
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

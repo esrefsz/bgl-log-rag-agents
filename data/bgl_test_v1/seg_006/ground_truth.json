@@ -1,0 +1,249 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     2,
+     60
+    ],
+    "n_alert": 34
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     78,
+     78
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     96,
+     96
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     177,
+     178
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     205,
+     207
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     232,
+     235
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     315,
+     601
+    ],
+    "n_alert": 162
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     895,
+     895
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     913,
+     913
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     939,
+     939
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     948,
+     957
+    ],
+    "n_alert": 5
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     967,
+     967
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     973,
+     990
+    ],
+    "n_alert": 12
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     997,
+     997
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1004,
+     1029
+    ],
+    "n_alert": 12
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1042,
+     1043
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1049,
+     1054
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1064,
+     1069
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1075,
+     1080
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1090,
+     1090
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1117,
+     1117
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 22,
+    "category": "KERNSERV",
+    "interval": [
+     1153,
+     1167
+    ],
+    "n_alert": 15
+   },
+   {
+    "fault_id": 29,
+    "category": "MONPOW",
+    "interval": [
+     1168,
+     1168
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     1227,
+     1227
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 4,
+    "category": "KERNMNTF",
+    "interval": [
+     1381,
+     1449
+    ],
+    "n_alert": 69
+   },
+   {
+    "fault_id": 2,
+    "category": "KERNSTOR",
+    "interval": [
+     1939,
+     1939
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 33,
+    "category": "KERNFLOAT",
+    "interval": [
+     1940,
+     1940
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

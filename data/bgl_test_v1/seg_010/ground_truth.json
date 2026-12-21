@@ -1,0 +1,78 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     106,
+     112
+    ],
+    "n_alert": 7
+   },
+   {
+    "fault_id": 36,
+    "category": "LINKBLL",
+    "interval": [
+     525,
+     526
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     527,
+     527
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1214,
+     1217
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1223,
+     1223
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1229,
+     1237
+    ],
+    "n_alert": 4
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1243,
+     1753
+    ],
+    "n_alert": 377
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     1253,
+     1253
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

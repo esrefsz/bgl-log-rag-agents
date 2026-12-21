@@ -1,0 +1,69 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     67,
+     67
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     132,
+     132
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     609,
+     609
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 19,
+    "category": "KERNPOW",
+    "interval": [
+     1152,
+     1167
+    ],
+    "n_alert": 16
+   },
+   {
+    "fault_id": 19,
+    "category": "KERNPOW",
+    "interval": [
+     1525,
+     1556
+    ],
+    "n_alert": 32
+   },
+   {
+    "fault_id": 12,
+    "category": "KERNMICRO",
+    "interval": [
+     1557,
+     1572
+    ],
+    "n_alert": 16
+   },
+   {
+    "fault_id": 26,
+    "category": "KERNCON",
+    "interval": [
+     1596,
+     1596
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     34,
+     34
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 17,
+    "category": "APPCHILD",
+    "interval": [
+     144,
+     175
+    ],
+    "n_alert": 32
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     544,
+     560
+    ],
+    "n_alert": 17
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     643,
+     643
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     759,
+     759
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     838,
+     838
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     954,
+     954
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1231,
+     1231
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1347,
+     1347
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 22,
+    "category": "KERNSERV",
+    "interval": [
+     1362,
+     1377
+    ],
+    "n_alert": 16
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1625,
+     1999
+    ],
+    "n_alert": 220
+   }
+  ]
+ }
+}

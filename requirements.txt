@@ -1,0 +1,8 @@
+requests
+numpy
+pandas
+scipy
+matplotlib   # figures.py
+# baselines/dl.py only:
+torch
+scikit-learn

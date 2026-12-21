@@ -1,0 +1,78 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 38,
+    "category": "KERNBIT",
+    "interval": [
+     1166,
+     1166
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1167,
+     1167
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1286,
+     1286
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 27,
+    "category": "KERNNOETH",
+    "interval": [
+     1382,
+     1382
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 27,
+    "category": "KERNNOETH",
+    "interval": [
+     1397,
+     1397
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1398,
+     1398
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1478,
+     1478
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1520,
+     1520
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

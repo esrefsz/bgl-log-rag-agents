@@ -1,0 +1,150 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 34,
+    "category": "KERNRTSA",
+    "interval": [
+     515,
+     515
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     516,
+     516
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     751,
+     751
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     870,
+     870
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     875,
+     906
+    ],
+    "n_alert": 32
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     972,
+     972
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1091,
+     1091
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1096,
+     1159
+    ],
+    "n_alert": 64
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1216,
+     1216
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1351,
+     1351
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1352,
+     1352
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1425,
+     1425
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1544,
+     1544
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1547,
+     1610
+    ],
+    "n_alert": 64
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1750,
+     1781
+    ],
+    "n_alert": 32
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     1919,
+     1919
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

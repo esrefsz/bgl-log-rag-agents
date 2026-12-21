@@ -1,0 +1,69 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     329,
+     329
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     335,
+     336
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     359,
+     359
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     377,
+     377
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     424,
+     424
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     667,
+     667
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 35,
+    "category": "MMCS",
+    "interval": [
+     759,
+     759
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

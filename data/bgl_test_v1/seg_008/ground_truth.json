@@ -1,0 +1,33 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 9,
+    "category": "APPRES",
+    "interval": [
+     1,
+     987
+    ],
+    "n_alert": 658
+   },
+   {
+    "fault_id": 9,
+    "category": "APPRES",
+    "interval": [
+     993,
+     1207
+    ],
+    "n_alert": 121
+   },
+   {
+    "fault_id": 11,
+    "category": "APPTO",
+    "interval": [
+     1776,
+     2000
+    ],
+    "n_alert": 225
+   }
+  ]
+ }
+}

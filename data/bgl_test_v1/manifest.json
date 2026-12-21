@@ -1,0 +1,371 @@
+{
+  "parameters": {
+    "seg_len": 2000,
+    "n_alert": 12,
+    "n_clean": 4,
+    "gap": 5,
+    "seed": 42,
+    "test_ratio": 0.2,
+    "max_alert_ratio": 0.5,
+    "region": "test",
+    "val_ratio": 0.05
+  },
+  "total_lines": 4747963,
+  "test_region_start": 3798371,
+  "region": [
+    3798371,
+    4747963
+  ],
+  "candidate_segments": 474,
+  "region_categories": [
+    "APPCHILD",
+    "APPOUT",
+    "APPRES",
+    "APPSEV",
+    "APPTO",
+    "APPTORUS",
+    "KERNCON",
+    "KERNDTLB",
+    "KERNFLOAT",
+    "KERNMC",
+    "KERNMNTF",
+    "KERNNOETH",
+    "KERNPAN",
+    "KERNREC",
+    "KERNRTSA",
+    "KERNRTSP",
+    "KERNSERV",
+    "KERNSOCK",
+    "KERNSTOR",
+    "KERNTERM",
+    "KERNTLBE",
+    "LINKBLL",
+    "LINKIAP",
+    "MASABNORM",
+    "MMCS",
+    "MONILL",
+    "MONPOW"
+  ],
+  "selected_segments": 18,
+  "total_logs": 36000,
+  "total_events": 121,
+  "covered_categories": 27,
+  "events_per_category": {
+    "APPSEV": 39,
+    "KERNRTSP": 20,
+    "KERNMC": 12,
+    "KERNSOCK": 9,
+    "MASABNORM": 7,
+    "KERNDTLB": 6,
+    "KERNMNTF": 4,
+    "KERNSERV": 3,
+    "APPRES": 2,
+    "APPOUT": 2,
+    "KERNNOETH": 1,
+    "KERNPAN": 1,
+    "KERNTERM": 1,
+    "KERNREC": 1,
+    "APPTORUS": 1,
+    "APPCHILD": 1,
+    "MONPOW": 1,
+    "KERNSTOR": 1,
+    "KERNFLOAT": 1,
+    "MONILL": 1,
+    "APPTO": 1,
+    "KERNCON": 1,
+    "LINKBLL": 1,
+    "KERNTLBE": 1,
+    "MMCS": 1,
+    "LINKIAP": 1,
+    "KERNRTSA": 1
+  },
+  "segments": [
+    {
+      "seg": "seg_000",
+      "bgl_lines": [
+        3892371,
+        3894370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 1,
+      "events": 1,
+      "categories": {
+        "KERNNOETH": 1
+      },
+      "alert_windows_100": 1
+    },
+    {
+      "seg": "seg_001",
+      "bgl_lines": [
+        4046371,
+        4048370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 2,
+      "events": 2,
+      "categories": {
+        "KERNPAN": 1,
+        "KERNMC": 1
+      },
+      "alert_windows_100": 2
+    },
+    {
+      "seg": "seg_002",
+      "bgl_lines": [
+        4098371,
+        4100370
+      ],
+      "selected_as": "clean",
+      "alert_lines": 0,
+      "events": 0,
+      "categories": {},
+      "alert_windows_100": 0
+    },
+    {
+      "seg": "seg_003",
+      "bgl_lines": [
+        4132371,
+        4134370
+      ],
+      "selected_as": "clean",
+      "alert_lines": 0,
+      "events": 0,
+      "categories": {},
+      "alert_windows_100": 0
+    },
+    {
+      "seg": "seg_004",
+      "bgl_lines": [
+        4198371,
+        4200370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 535,
+      "events": 4,
+      "categories": {
+        "KERNTERM": 1,
+        "KERNREC": 1,
+        "APPTORUS": 1,
+        "KERNSOCK": 1
+      },
+      "alert_windows_100": 7
+    },
+    {
+      "seg": "seg_005",
+      "bgl_lines": [
+        4214371,
+        4216370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 292,
+      "events": 11,
+      "categories": {
+        "KERNRTSP": 4,
+        "KERNMC": 3,
+        "APPCHILD": 1,
+        "KERNSOCK": 1,
+        "KERNSERV": 1,
+        "APPSEV": 1
+      },
+      "alert_windows_100": 13
+    },
+    {
+      "seg": "seg_006",
+      "bgl_lines": [
+        4218371,
+        4220370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 336,
+      "events": 27,
+      "categories": {
+        "APPSEV": 21,
+        "KERNSERV": 1,
+        "MONPOW": 1,
+        "KERNSOCK": 1,
+        "KERNMNTF": 1,
+        "KERNSTOR": 1,
+        "KERNFLOAT": 1
+      },
+      "alert_windows_100": 15
+    },
+    {
+      "seg": "seg_007",
+      "bgl_lines": [
+        4226371,
+        4228370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 1,
+      "events": 1,
+      "categories": {
+        "MONILL": 1
+      },
+      "alert_windows_100": 1
+    },
+    {
+      "seg": "seg_008",
+      "bgl_lines": [
+        4256371,
+        4258370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 1004,
+      "events": 3,
+      "categories": {
+        "APPRES": 2,
+        "APPTO": 1
+      },
+      "alert_windows_100": 16
+    },
+    {
+      "seg": "seg_009",
+      "bgl_lines": [
+        4302371,
+        4304370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 526,
+      "events": 17,
+      "categories": {
+        "KERNRTSP": 7,
+        "KERNDTLB": 6,
+        "APPSEV": 2,
+        "MASABNORM": 1,
+        "KERNCON": 1
+      },
+      "alert_windows_100": 15
+    },
+    {
+      "seg": "seg_010",
+      "bgl_lines": [
+        4304371,
+        4306370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 395,
+      "events": 8,
+      "categories": {
+        "APPSEV": 4,
+        "KERNSOCK": 2,
+        "LINKBLL": 1,
+        "MASABNORM": 1
+      },
+      "alert_windows_100": 8
+    },
+    {
+      "seg": "seg_011",
+      "bgl_lines": [
+        4598371,
+        4600370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 724,
+      "events": 5,
+      "categories": {
+        "KERNSOCK": 1,
+        "KERNMNTF": 1,
+        "APPSEV": 1,
+        "MASABNORM": 1,
+        "KERNTLBE": 1
+      },
+      "alert_windows_100": 10
+    },
+    {
+      "seg": "seg_012",
+      "bgl_lines": [
+        4616371,
+        4618370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 1021,
+      "events": 14,
+      "categories": {
+        "KERNMC": 3,
+        "KERNRTSP": 3,
+        "MASABNORM": 2,
+        "KERNSOCK": 2,
+        "KERNSERV": 1,
+        "MMCS": 1,
+        "APPSEV": 1,
+        "KERNMNTF": 1
+      },
+      "alert_windows_100": 17
+    },
+    {
+      "seg": "seg_013",
+      "bgl_lines": [
+        4650371,
+        4652370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 168,
+      "events": 9,
+      "categories": {
+        "APPSEV": 3,
+        "MASABNORM": 2,
+        "KERNSOCK": 1,
+        "KERNMNTF": 1,
+        "KERNRTSP": 1,
+        "LINKIAP": 1
+      },
+      "alert_windows_100": 6
+    },
+    {
+      "seg": "seg_014",
+      "bgl_lines": [
+        4656371,
+        4658370
+      ],
+      "selected_as": "clean",
+      "alert_lines": 0,
+      "events": 0,
+      "categories": {},
+      "alert_windows_100": 0
+    },
+    {
+      "seg": "seg_015",
+      "bgl_lines": [
+        4672371,
+        4674370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 849,
+      "events": 3,
+      "categories": {
+        "APPOUT": 2,
+        "APPSEV": 1
+      },
+      "alert_windows_100": 9
+    },
+    {
+      "seg": "seg_016",
+      "bgl_lines": [
+        4702371,
+        4704370
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 204,
+      "events": 16,
+      "categories": {
+        "KERNRTSP": 5,
+        "KERNMC": 5,
+        "APPSEV": 5,
+        "KERNRTSA": 1
+      },
+      "alert_windows_100": 13
+    },
+    {
+      "seg": "seg_017",
+      "bgl_lines": [
+        4720371,
+        4722370
+      ],
+      "selected_as": "clean",
+      "alert_lines": 0,
+      "events": 0,
+      "categories": {},
+      "alert_windows_100": 0
+    }
+  ]
+}

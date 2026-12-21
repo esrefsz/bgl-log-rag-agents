@@ -1,0 +1,87 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     338,
+     354
+    ],
+    "n_alert": 16
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     341,
+     341
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     433,
+     449
+    ],
+    "n_alert": 15
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     447,
+     447
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     625,
+     625
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 4,
+    "category": "KERNMNTF",
+    "interval": [
+     630,
+     745
+    ],
+    "n_alert": 116
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     1095,
+     1097
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1098,
+     1105
+    ],
+    "n_alert": 8
+   },
+   {
+    "fault_id": 20,
+    "category": "LINKIAP",
+    "interval": [
+     1106,
+     1113
+    ],
+    "n_alert": 8
+   }
+  ]
+ }
+}

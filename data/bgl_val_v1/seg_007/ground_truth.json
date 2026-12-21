@@ -1,0 +1,51 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     425,
+     425
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     664,
+     664
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     706,
+     706
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 25,
+    "category": "KERNPAN",
+    "interval": [
+     896,
+     896
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 4,
+    "category": "KERNMNTF",
+    "interval": [
+     1198,
+     1870
+    ],
+    "n_alert": 673
+   }
+  ]
+ }
+}

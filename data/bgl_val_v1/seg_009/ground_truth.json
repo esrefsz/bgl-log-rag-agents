@@ -1,0 +1,15 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 31,
+    "category": "MASNORM",
+    "interval": [
+     6,
+     6
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

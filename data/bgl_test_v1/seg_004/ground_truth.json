@@ -1,0 +1,42 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 5,
+    "category": "KERNTERM",
+    "interval": [
+     1,
+     6
+    ],
+    "n_alert": 6
+   },
+   {
+    "fault_id": 6,
+    "category": "KERNREC",
+    "interval": [
+     7,
+     518
+    ],
+    "n_alert": 512
+   },
+   {
+    "fault_id": 30,
+    "category": "APPTORUS",
+    "interval": [
+     588,
+     592
+    ],
+    "n_alert": 5
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     868,
+     879
+    ],
+    "n_alert": 12
+   }
+  ]
+ }
+}

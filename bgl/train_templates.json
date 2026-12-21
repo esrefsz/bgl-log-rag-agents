@@ -1,0 +1,580 @@
+{
+ "train_last_line": 3798370,
+ "categories": {
+  "KERNDTLB": {
+   "train_alerts": 152723,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 152723
+   },
+   "templates": [
+    {
+     "template": "data TLB error interrupt",
+     "count": 152723,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNSTOR": {
+   "train_alerts": 63488,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 63488
+   },
+   "templates": [
+    {
+     "template": "data storage interrupt",
+     "count": 63488,
+     "normal_with_same_template": 2
+    }
+   ]
+  },
+  "KERNMNTF": {
+   "train_alerts": 29091,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 29091
+   },
+   "templates": [
+    {
+     "template": "Lustre mount FAILED : bglio818 : point <PATH>",
+     "count": 43,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "Lustre mount FAILED : bglio828 : point <PATH>",
+     "count": 43,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "Lustre mount FAILED : bglio817 : point <PATH>",
+     "count": 42,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "Lustre mount FAILED : bglio827 : point <PATH>",
+     "count": 42,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "Lustre mount FAILED : bglio826 : point <PATH>",
+     "count": 42,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "Lustre mount FAILED : bglio820 : point <PATH>",
+     "count": 42,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPSEV": {
+   "train_alerts": 21573,
+   "type_component_level": {
+    "RAS APP FATAL": 21573
+   },
+   "templates": [
+    {
+     "template": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>: Link has been severed",
+     "count": 13949,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "ciod: Error reading message prefix after LOGIN_MESSAGE on CioStream socket to <IP>: Link has been severed",
+     "count": 5475,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "ciod: Error reading message prefix after VERSION_MESSAGE on CioStream socket to <IP>: Link has been severed",
+     "count": 2048,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "ciod: Error reading message prefix after UNKNOWN on CioStream socket to <IP>: Link has been severed",
+     "count": 101,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNTERM": {
+   "train_alerts": 18218,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 18218
+   },
+   "templates": [
+    {
+     "template": "rts: kernel terminated for reason <N>",
+     "count": 13467,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, type=<N>, cpu=<N>, index=<N>, total=<N>",
+     "count": 2378,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "rts: kernel terminated for reason 1004rts: bad message header: expecting type <N>, type=<N>, cpu=<N>, index=<N>, total=<N>",
+     "count": 1139,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "rts: kernel terminated for reason 1001rts: bad message header: invalid cpu, type=<N>, cpu=<N>, index=<N>, total=<HEX>",
+     "count": 918,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "rts: kernel terminated for reason 1002rts: bad message header: too many packets, type=<N>, cpu=<N>, index=<N>, total=<N>,",
+     "count": 133,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "rts: kernel terminated for reason 1002rts: bad message header: too many packets, type=<N>, cpu=<N>, index=<N>, total=<HEX>",
+     "count": 104,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPREAD": {
+   "train_alerts": 5983,
+   "type_component_level": {
+    "RAS APP FATAL": 5983
+   },
+   "templates": [
+    {
+     "template": "ciod: failed to read message prefix on control stream (CioStream socket to <IP>",
+     "count": 5983,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNRTSP": {
+   "train_alerts": 3893,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 3893
+   },
+   "templates": [
+    {
+     "template": "rts panic! - stopping execution",
+     "count": 3893,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPUNAV": {
+   "train_alerts": 2048,
+   "type_component_level": {
+    "RAS APP FATAL": 2048
+   },
+   "templates": [
+    {
+     "template": "ciod: Error creating node map from file <PATH>: Resource temporarily unavailable",
+     "count": 2048,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNMICRO": {
+   "train_alerts": 1503,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 1503
+   },
+   "templates": [
+    {
+     "template": "Microloader Assertion",
+     "count": 1503,
+     "normal_with_same_template": 1
+    }
+   ]
+  },
+  "KERNREC": {
+   "train_alerts": 1024,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 1024
+   },
+   "templates": [
+    {
+     "template": "Error receiving packet on tree network, expecting type <N> instead of type <N> (softheader=<HEX> <HEX> <HEX> <HEX>) PSR0=<HEX> PSR1=<HEX> PRXF=<HEX> PIXF=<HEX>",
+     "count": 1024,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNMNT": {
+   "train_alerts": 720,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 720
+   },
+   "templates": [
+    {
+     "template": "Error: unable to mount filesystem",
+     "count": 720,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPBUSY": {
+   "train_alerts": 512,
+   "type_component_level": {
+    "RAS APP FATAL": 512
+   },
+   "templates": [
+    {
+     "template": "ciod: Error creating node map from file <PATH>: Device or resource busy",
+     "count": 512,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPCHILD": {
+   "train_alerts": 288,
+   "type_component_level": {
+    "RAS APP FATAL": 288
+   },
+   "templates": [
+    {
+     "template": "ciod: Error creating node map from file <PATH>: No child processes",
+     "count": 256,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "ciod: Error creating node map from file .<PATH><N>-mid: No child processes",
+     "count": 32,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNMC": {
+   "train_alerts": 256,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 256
+   },
+   "templates": [
+    {
+     "template": "machine check interrupt",
+     "count": 141,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "machine check interrupt (bit=<HEX>): L3 major internal error",
+     "count": 48,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "machine check interrupt (bit=<HEX>): L2 dcache unit data parity error",
+     "count": 44,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "DDR machine check register: <HEX> <HEX>",
+     "count": 18,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "machine check interrupt (bit=<HEX>): L2 DCU read error",
+     "count": 3,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "machine check interrupt (bit=<HEX>): Torus<PATH> read error <N>",
+     "count": 2,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNPOW": {
+   "train_alerts": 192,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 192
+   },
+   "templates": [
+    {
+     "template": "Power deactivated: <LOC>",
+     "count": 192,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "LINKIAP": {
+   "train_alerts": 158,
+   "type_component_level": {
+    "RAS LINKCARD FATAL": 158
+   },
+   "templates": [
+    {
+     "template": "MidplaneSwitchController::receiveTrain() iap failed: <LOC>, status=<HEX> <HEX>",
+     "count": 158,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPALLOC": {
+   "train_alerts": 144,
+   "type_component_level": {
+    "RAS APP FATAL": 144
+   },
+   "templates": [
+    {
+     "template": "ciod: Error creating node map from file <PATH>: Cannot allocate memory",
+     "count": 144,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNSOCK": {
+   "train_alerts": 122,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 122
+   },
+   "templates": [
+    {
+     "template": "MailboxMonitor::serviceMailboxes() lib_ido_error: -<N> socket closed",
+     "count": 122,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPRES": {
+   "train_alerts": 114,
+   "type_component_level": {
+    "RAS APP FATAL": 114
+   },
+   "templates": [
+    {
+     "template": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <IP>: Connection reset by peer",
+     "count": 114,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "LINKDISC": {
+   "train_alerts": 24,
+   "type_component_level": {
+    "RAS LINKCARD FATAL": 24
+   },
+   "templates": [
+    {
+     "template": "MidplaneSwitchController::sendTrain() port disconnected: <LOC>",
+     "count": 24,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "MASABNORM": {
+   "train_alerts": 18,
+   "type_component_level": {
+    "RAS BGLMASTER FAILURE": 18
+   },
+   "templates": [
+    {
+     "template": "mmcs_server exited abnormally due to signal: Aborted",
+     "count": 11,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "ciodb exited abnormally due to signal: Aborted",
+     "count": 4,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "mmcs_server exited abnormally due to signal: Segmentation fault",
+     "count": 3,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNPAN": {
+   "train_alerts": 16,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 16
+   },
+   "templates": [
+    {
+     "template": "kernel panic",
+     "count": 16,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "LINKPAP": {
+   "train_alerts": 14,
+   "type_component_level": {
+    "RAS LINKCARD FATAL": 14
+   },
+   "templates": [
+    {
+     "template": "MidplaneSwitchController::parityAlignment() pap failed: <LOC>, status=<HEX> <HEX>",
+     "count": 14,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNCON": {
+   "train_alerts": 14,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 14
+   },
+   "templates": [
+    {
+     "template": "MailboxMonitor::serviceMailboxes() lib_ido_error: -<N> BGLERR_IDO_PKT_TIMEOUT connection lost to node<PATH> card",
+     "count": 14,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNNOETH": {
+   "train_alerts": 12,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 12
+   },
+   "templates": [
+    {
+     "template": "no ethernet link",
+     "count": 12,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "MASNORM": {
+   "train_alerts": 10,
+   "type_component_level": {
+    "RAS BGLMASTER FAILURE": 10
+   },
+   "templates": [
+    {
+     "template": "mmcs_server exited normally with exit code <N>",
+     "count": 9,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "ciodb exited normally with exit code <N>",
+     "count": 1,
+     "normal_with_same_template": 1
+    }
+   ]
+  },
+  "KERNPROG": {
+   "train_alerts": 5,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 5
+   },
+   "templates": [
+    {
+     "template": "program interrupt",
+     "count": 5,
+     "normal_with_same_template": 3662
+    }
+   ]
+  },
+  "MONPOW": {
+   "train_alerts": 3,
+   "type_component_level": {
+    "NULL MONITOR FAILURE": 3
+   },
+   "templates": [
+    {
+     "template": "monitor caught java.lang.UnsupportedOperationException: power module U69 not present and is stopping",
+     "count": 1,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "power module status fault detected on node card. status registers are: <N>/<N>/<N>/<N>",
+     "count": 1,
+     "normal_with_same_template": 0
+    },
+    {
+     "template": "monitor caught java.lang.UnsupportedOperationException: power module U68 not present and is stopping",
+     "count": 1,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "APPTORUS": {
+   "train_alerts": 2,
+   "type_component_level": {
+    "RAS APP FATAL": 2
+   },
+   "templates": [
+    {
+     "template": "external input interrupt (unit=<HEX> bit=<HEX>): uncorrectable torus error",
+     "count": 2,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "MONNULL": {
+   "train_alerts": 2,
+   "type_component_level": {
+    "NULL MONITOR FAILURE": 2
+   },
+   "templates": [
+    {
+     "template": "While inserting monitor info into DB caught java.lang.NullPointerException",
+     "count": 2,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNFLOAT": {
+   "train_alerts": 2,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 2
+   },
+   "templates": [
+    {
+     "template": "floating point unavailable interrupt",
+     "count": 2,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNRTSA": {
+   "train_alerts": 2,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 2
+   },
+   "templates": [
+    {
+     "template": "rts assertion failed: `personality->version == BGLPERSONALITY_VERSION' in `void start()' at start.cc:<N>",
+     "count": 2,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNEXT": {
+   "train_alerts": 1,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 1
+   },
+   "templates": [
+    {
+     "template": "external input interrupt (unit=<HEX> bit=<HEX>): tree header with no target waiting",
+     "count": 1,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "KERNBIT": {
+   "train_alerts": 1,
+   "type_component_level": {
+    "RAS KERNEL FATAL": 1
+   },
+   "templates": [
+    {
+     "template": "ddr: redundant bit steering failed, sequencer timeout",
+     "count": 1,
+     "normal_with_same_template": 0
+    }
+   ]
+  },
+  "MMCS": {
+   "train_alerts": 1,
+   "type_component_level": {
+    "RAS MMCS FATAL": 1
+   },
+   "templates": [
+    {
+     "template": "L3 major internal error",
+     "count": 1,
+     "normal_with_same_template": 0
+    }
+   ]
+  }
+ }
+}

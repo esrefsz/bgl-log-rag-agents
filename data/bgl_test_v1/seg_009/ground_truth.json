@@ -1,0 +1,159 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     82,
+     82
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 1,
+    "category": "KERNDTLB",
+    "interval": [
+     83,
+     83
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     194,
+     194
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 1,
+    "category": "KERNDTLB",
+    "interval": [
+     195,
+     195
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     306,
+     306
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 1,
+    "category": "KERNDTLB",
+    "interval": [
+     307,
+     307
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     418,
+     418
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 1,
+    "category": "KERNDTLB",
+    "interval": [
+     419,
+     419
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     530,
+     530
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 1,
+    "category": "KERNDTLB",
+    "interval": [
+     531,
+     531
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     642,
+     642
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 1,
+    "category": "KERNDTLB",
+    "interval": [
+     643,
+     643
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     754,
+     754
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     757,
+     1258
+    ],
+    "n_alert": 378
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     870,
+     870
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1264,
+     1470
+    ],
+    "n_alert": 133
+   },
+   {
+    "fault_id": 26,
+    "category": "KERNCON",
+    "interval": [
+     1851,
+     1851
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

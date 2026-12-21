@@ -1,0 +1,15 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     159,
+     211
+    ],
+    "n_alert": 53
+   }
+  ]
+ }
+}

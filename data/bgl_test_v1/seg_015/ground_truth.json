@@ -1,0 +1,33 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 13,
+    "category": "APPOUT",
+    "interval": [
+     1152,
+     1962
+    ],
+    "n_alert": 811
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     1963,
+     2000
+    ],
+    "n_alert": 37
+   },
+   {
+    "fault_id": 13,
+    "category": "APPOUT",
+    "interval": [
+     1982,
+     1982
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

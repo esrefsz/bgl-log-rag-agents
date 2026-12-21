@@ -1,0 +1,232 @@
+{
+  "parameters": {
+    "seg_len": 2000,
+    "n_alert": 6,
+    "n_clean": 2,
+    "gap": 5,
+    "seed": 42,
+    "test_ratio": 0.2,
+    "max_alert_ratio": 0.5,
+    "region": "val",
+    "val_ratio": 0.05
+  },
+  "total_lines": 4747963,
+  "test_region_start": 3798371,
+  "region": [
+    3560973,
+    3798370
+  ],
+  "candidate_segments": 118,
+  "region_categories": [
+    "APPSEV",
+    "KERNBIT",
+    "KERNCON",
+    "KERNMC",
+    "KERNMICRO",
+    "KERNMNTF",
+    "KERNNOETH",
+    "KERNPAN",
+    "KERNPOW",
+    "KERNPROG",
+    "KERNREC",
+    "KERNRTSA",
+    "KERNRTSP",
+    "KERNSOCK",
+    "KERNTERM",
+    "MASNORM",
+    "MMCS"
+  ],
+  "selected_segments": 11,
+  "total_logs": 22000,
+  "total_events": 44,
+  "covered_categories": 17,
+  "events_per_category": {
+    "KERNMC": 11,
+    "KERNRTSP": 11,
+    "KERNCON": 3,
+    "KERNPAN": 3,
+    "KERNPOW": 2,
+    "KERNMICRO": 2,
+    "KERNNOETH": 2,
+    "APPSEV": 1,
+    "KERNBIT": 1,
+    "KERNRTSA": 1,
+    "MMCS": 1,
+    "KERNPROG": 1,
+    "KERNMNTF": 1,
+    "KERNSOCK": 1,
+    "KERNTERM": 1,
+    "KERNREC": 1,
+    "MASNORM": 1
+  },
+  "segments": [
+    {
+      "seg": "seg_000",
+      "bgl_lines": [
+        3564973,
+        3566972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 68,
+      "events": 7,
+      "categories": {
+        "KERNMC": 3,
+        "KERNPOW": 2,
+        "KERNMICRO": 1,
+        "KERNCON": 1
+      },
+      "alert_windows_100": 5
+    },
+    {
+      "seg": "seg_001",
+      "bgl_lines": [
+        3596973,
+        3598972
+      ],
+      "selected_as": "clean",
+      "alert_lines": 0,
+      "events": 0,
+      "categories": {},
+      "alert_windows_100": 0
+    },
+    {
+      "seg": "seg_002",
+      "bgl_lines": [
+        3604973,
+        3606972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 53,
+      "events": 1,
+      "categories": {
+        "APPSEV": 1
+      },
+      "alert_windows_100": 2
+    },
+    {
+      "seg": "seg_003",
+      "bgl_lines": [
+        3620973,
+        3622972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 8,
+      "events": 8,
+      "categories": {
+        "KERNMC": 3,
+        "KERNRTSP": 2,
+        "KERNNOETH": 2,
+        "KERNBIT": 1
+      },
+      "alert_windows_100": 5
+    },
+    {
+      "seg": "seg_004",
+      "bgl_lines": [
+        3624973,
+        3626972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 11,
+      "events": 9,
+      "categories": {
+        "KERNRTSP": 3,
+        "KERNPAN": 2,
+        "KERNMC": 2,
+        "KERNMICRO": 1,
+        "KERNRTSA": 1
+      },
+      "alert_windows_100": 3
+    },
+    {
+      "seg": "seg_005",
+      "bgl_lines": [
+        3644973,
+        3646972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 8,
+      "events": 7,
+      "categories": {
+        "KERNRTSP": 5,
+        "KERNMC": 1,
+        "MMCS": 1
+      },
+      "alert_windows_100": 4
+    },
+    {
+      "seg": "seg_006",
+      "bgl_lines": [
+        3648973,
+        3650972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 3,
+      "events": 3,
+      "categories": {
+        "KERNCON": 2,
+        "KERNPROG": 1
+      },
+      "alert_windows_100": 3
+    },
+    {
+      "seg": "seg_007",
+      "bgl_lines": [
+        3656973,
+        3658972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 677,
+      "events": 5,
+      "categories": {
+        "KERNMC": 2,
+        "KERNRTSP": 1,
+        "KERNPAN": 1,
+        "KERNMNTF": 1
+      },
+      "alert_windows_100": 12
+    },
+    {
+      "seg": "seg_008",
+      "bgl_lines": [
+        3660973,
+        3662972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 1316,
+      "events": 3,
+      "categories": {
+        "KERNSOCK": 1,
+        "KERNTERM": 1,
+        "KERNREC": 1
+      },
+      "alert_windows_100": 14
+    },
+    {
+      "seg": "seg_009",
+      "bgl_lines": [
+        3688973,
+        3690972
+      ],
+      "selected_as": "coverage",
+      "alert_lines": 1,
+      "events": 1,
+      "categories": {
+        "MASNORM": 1
+      },
+      "alert_windows_100": 1
+    },
+    {
+      "seg": "seg_010",
+      "bgl_lines": [
+        3746973,
+        3748972
+      ],
+      "selected_as": "clean",
+      "alert_lines": 0,
+      "events": 0,
+      "categories": {},
+      "alert_windows_100": 0
+    }
+  ]
+}

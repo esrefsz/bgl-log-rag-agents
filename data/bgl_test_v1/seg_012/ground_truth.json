@@ -1,0 +1,132 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     25,
+     25
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     141,
+     141
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     220,
+     220
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     336,
+     336
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 16,
+    "category": "KERNMC",
+    "interval": [
+     415,
+     415
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 8,
+    "category": "KERNRTSP",
+    "interval": [
+     531,
+     531
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 22,
+    "category": "KERNSERV",
+    "interval": [
+     540,
+     554
+    ],
+    "n_alert": 15
+   },
+   {
+    "fault_id": 35,
+    "category": "MMCS",
+    "interval": [
+     555,
+     556
+    ],
+    "n_alert": 2
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     703,
+     703
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 3,
+    "category": "APPSEV",
+    "interval": [
+     704,
+     814
+    ],
+    "n_alert": 110
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     815,
+     818
+    ],
+    "n_alert": 4
+   },
+   {
+    "fault_id": 4,
+    "category": "KERNMNTF",
+    "interval": [
+     823,
+     1706
+    ],
+    "n_alert": 881
+   },
+   {
+    "fault_id": 23,
+    "category": "MASABNORM",
+    "interval": [
+     1193,
+     1193
+    ],
+    "n_alert": 1
+   },
+   {
+    "fault_id": 18,
+    "category": "KERNSOCK",
+    "interval": [
+     1729,
+     1729
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}

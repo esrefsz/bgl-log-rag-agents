@@ -1,0 +1,12 @@
+data/BGL/
+data/bgl_test_v1_gap*/
+runs/
+output/
+figures/
+baselines/cache/
+__pycache__/
+*.pyc
+.env
+*.key
+config.local*.json
+runs_test/

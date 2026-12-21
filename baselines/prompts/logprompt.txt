@@ -1,0 +1,16 @@
+# LogPrompt CoT prompt for anomaly detection, verbatim from Liu et al., "Interpretable Online Log
+# Analysis Using Large Language Models with Prompt Strategies", ICPC 2024 (arXiv 2308.07610), Sec. 3.4.2,
+# with the format-control functions of Sec. 3.3:
+#   f_x([X])   = "There are N logs, the logs begin: (1)[X]1 (2)[X]2 ... (N)[X]N"
+#   f_z([Z],S) = "Organize your answer to be the following format: (1) x-y ... (N) x-y, where x is S and y is the reason."
+#   S_a        = "a binary choice between abnormal and normal"
+# Placeholders filled by llm_baselines.py: {n} = number of entries, {entries} = "(i) <log>" lines,
+# {format} = "(1) x-y\n(2) x-y\n...". Answers are parsed from the "(i) normal|abnormal - reason" lines.
+# Differences from the official repo (github.com/lunyiliu/LogPrompt): the repo puts the format
+# instruction before the logs and packs logs up to 3000 characters; we use the paper's order and
+# a fixed number of entries per call (--batch).
+Classify the given log entries into normal and abnormal categories. Do it with these steps: (a) Mark it normal when values (such as memory address, floating number and register value) in a log are invalid. (b) Mark it normal when lack of information. (c) Never consider <*> and missing values as abnormal patterns. (d) Mark it abnormal when and only when the alert is explicitly expressed in textual content (such as keywords like error or interrupt). Concisely explain your reason for each log. There are {n} logs, the logs begin:
+{entries}
+Organize your answer to be the following format:
+{format}
+where x is a binary choice between abnormal and normal and y is the reason.

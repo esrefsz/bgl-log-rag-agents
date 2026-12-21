@@ -1,0 +1,13 @@
+# RAGLog (Pan, Wong & Yuan, arXiv 2311.05261, 2023). The paper does NOT print its prompt; it states that
+# "one predefined prompt template from a Question and Answer pipeline" (LangChain) was used and that the
+# LLM (temperature 0.1) was directed to answer "normal" or "abnormal". This file is therefore a
+# RECONSTRUCTION: LangChain's default RetrievalQA "stuff" prompt, whose context is the retrieved NORMAL
+# training entries, and a question that asks for that one-word verdict.
+# Placeholders: {examples} = retrieved normal entries (one per line), {query} = the log entry.
+Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer.
+
+{examples}
+
+Question: The context above contains normal log entries of this system. Is the following log entry normal or abnormal? Answer with one word, normal or abnormal.
+Log entry: {query}
+Helpful Answer:

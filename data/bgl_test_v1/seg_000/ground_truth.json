@@ -1,0 +1,15 @@
+{
+ "BGL": {
+  "anomalies": [
+   {
+    "fault_id": 27,
+    "category": "KERNNOETH",
+    "interval": [
+     1023,
+     1023
+    ],
+    "n_alert": 1
+   }
+  ]
+ }
+}
